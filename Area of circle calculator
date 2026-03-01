@@ -1,0 +1,8 @@
+#area of circle calculator
+diameter = float(input("What is the diameter of this circle?"))
+pi = int(3.14)
+radius = diameter / 2
+area = pi * (radius ** 2)
+
+if diameter > 0:
+    print("The area of this circle is " + str(area) + ".")
